@@ -1,17 +1,17 @@
 import numpy as np
 
-# numbers = np.random.randint(1, 100, size=5)
-# print(numbers)
+numbers = np.random.randint(1, 100, size=5)
+print(numbers)
 
-# number = np.random.rand(5)
-# print(number)
+number = np.random.rand(5)
+print(number)
 
-# num = np.random.randn(5)
-# print(num)
+num = np.random.randn(5)
+print(num)
 
-# rng = np.random.default_rng(seed=42)
-# numbers = rng.integers(1, 100, size=5)
-# print(numbers)
+rng = np.random.default_rng(seed=42)
+numbers = rng.integers(1, 100, size=5)
+print(numbers)
 
 
 #Calculate the average of each row in a matrix.
@@ -63,3 +63,11 @@ Mat_2 = np.array([
 
 product = np.dot(Mat_1, Mat_2)
 print(product)
+
+
+A = np.array([1, 2, 3])
+B = np.array([4, 5, 6])
+
+result = np.dot(A, B)
+
+print(result)
