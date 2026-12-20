@@ -7,5 +7,3 @@ for i in range(1,num):
 
 print(num)
 
-name = "Instagram"
-print(name[2:6])

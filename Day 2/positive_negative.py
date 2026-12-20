@@ -7,3 +7,5 @@ if number >= 0:
 
 else:
     print("The number is negative.")
+
+

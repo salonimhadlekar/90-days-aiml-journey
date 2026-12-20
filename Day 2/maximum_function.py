@@ -13,3 +13,4 @@ def max_of_three(a,b,c):
 
 result = max_of_three(10,100,40)
 print(result)
+
